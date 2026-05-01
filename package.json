@@ -1,0 +1,36 @@
+{
+  "name": "vuetify-project",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "eslint",
+    "lint:fix": "eslint --fix",
+    "mcp": "ruler apply",
+    "mcp:revert": "ruler revert"
+  },
+  "dependencies": {
+    "@mdi/font": "7.4.47",
+    "nuxt": "^4.4.4",
+    "vue": "^3.5.33",
+    "vuetify": "^4.0.6",
+    "vuetify-nuxt-module": "^1.0.0-beta.1"
+  },
+  "devDependencies": {
+    "@intellectronica/ruler": "^0.3.39",
+    "@nuxt/eslint": "^1.15.2",
+    "@nuxt/fonts": "^0.14.0",
+    "@unocss/nuxt": "^66.6.8",
+    "@unocss/preset-wind4": "^66.6.8",
+    "@unocss/transformer-directives": "^66.6.8",
+    "eslint": "^10.2.1",
+    "eslint-config-vuetify": "^4.6.2",
+    "sass": "^1.99.0",
+    "unocss": "^66.6.8",
+    "unocss-preset-vuetify": "^0.3.0"
+  }
+}
